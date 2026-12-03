@@ -208,7 +208,7 @@
           github: 'https://github.com/wannabeyourfriend',
           cv: $('.nav-cta a') ? $('.nav-cta a').href : '#',
           linkedin: 'https://www.linkedin.com/in/zixuan-wang-6b6b233b2',
-          mail: 'mailto:zixuan.alex.wang@outlook.com'
+          mail: 'mailto:alex.zixuan.wang@outlook.com'
         };
         if (urls[arg]) { window.open(urls[arg], '_blank'); print('opening ' + arg + ' ↗\n'); }
         else print('open what? github | cv | linkedin | mail\n');
