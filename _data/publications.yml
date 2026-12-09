@@ -17,7 +17,7 @@ publications:
     authors: "Alvin Zhang*, Xuecheng Liu*, <strong>Zixuan Wang*</strong>, Fahim Tajwar, Daman Arora, Ruslan Salakhutdinov, Daniel Khashabi, Yuda Song, Andrea Zanette"
     page: https://arxiv.org/abs/2609.35738
     pdf: https://arxiv.org/pdf/2609.35738
-    project: https://harness-learning.az04bz.chatgpt.site/
+    project: https://alvinzh04.github.io/Harness-Learning-Website/
     summary: "Training a proposer to adapt a solver's executable harness from execution feedback, with transfer to unseen tasks."
     image: ./assets/img/harness-learning.png
     diagram: true
