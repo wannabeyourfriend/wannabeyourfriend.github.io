@@ -259,7 +259,8 @@
     singapore:   { lat: 1.35,   lon: 103.82, label: 'singapore' },
     addis:       { lat: 9.03,   lon: 38.74,  label: 'addis ababa' },
     saopaulo:    { lat: -23.55, lon: -46.63, label: 'são paulo' },
-    salvador:    { lat: -12.97, lon: -38.50, label: 'salvador' }
+    salvador:    { lat: -12.97, lon: -38.50, label: 'salvador' },
+    sydney:      { lat: -33.87, lon: 151.21, label: 'sydney' }
   };
   var ROUTES = [
     ['beijing', 'changsha'],
@@ -268,7 +269,8 @@
     ['addis', 'saopaulo'],
     ['saopaulo', 'salvador'],
     ['beijing', 'losangeles'], // the exchange semester
-    ['losangeles', 'sandiego']
+    ['losangeles', 'sandiego'],
+    ['beijing', 'sydney']
   ];
 
   function slerp(a, b, f) {
