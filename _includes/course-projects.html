@@ -4,12 +4,11 @@
       <div class="reveal">
         <span class="sec-num mono">06</span>
         <h2 class="sec-label">Course<br>Projects</h2>
-        <p class="sec-sub">Selected coursework and class projects.</p>
       </div>
     </aside>
     <div class="sec-body">
       {% for link in site.data.publications.course_projects %}
-      {% include project-row.html link=link %}
+      {% if link.selected %}{% include compact-row.html link=link %}{% endif %}
       {% endfor %}
     </div>
   </div>

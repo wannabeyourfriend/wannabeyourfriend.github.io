@@ -137,7 +137,7 @@
     'research.txt': '1. Reliable and scalable LLM agents\n2. Learning from interaction and harness adaptation\n3. Memory, personalization, and agent evaluation',
     'secrets.txt': 'nice try. the real secrets are the friends we made along the way ✳'
   };
-  var SECTIONS = ['about', 'research', 'education', 'experience', 'research-projects', 'blogs', 'course-projects', 'tokens'];
+  var SECTIONS = ['about', 'research', 'research-projects', 'experience', 'education', 'blogs', 'course-projects', 'tokens'];
 
   function buildTerm() {
     term = document.createElement('div');

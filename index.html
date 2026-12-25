@@ -9,17 +9,12 @@ layout: homepage
         <span class="sec-num mono">01</span>
         <h2 class="sec-label">About</h2>
       </div>
-      <figure class="portrait reveal" style="--d:.1s">
-        <img src="/assets/img/avatar.png" alt="Portrait of Zixuan (Alex) Wang">
-        <figcaption>Zixuan (Alex) Wang</figcaption>
-      </figure>
     </aside>
     <div class="sec-body">
       <p class="lede reveal">
-        I am Zixuan (Alex) Wang, a Mathematics and Physics undergraduate at <strong><img class="inline-logo" src="/assets/img/tsinghua.png" width="20" height="20" alt="">Tsinghua University</strong> (entered in 2023),
-        with a minor in Artificial Intelligence.
-        I study <strong>agentic reinforcement learning</strong> and <strong>LLM personalization</strong>,
-        with an interest in how agents learn from interaction and adapt to new tasks and users.
+        I am interested in building <strong>reliable and scalable LLM agents</strong>.
+        I study how agents learn from interaction, use memory over long horizons, and adapt to different tasks and users.
+        My recent work focuses on harness adaptation, user simulation, and agent evaluation.
       </p>
       <p class="reveal">
         I have worked as a research assistant at <strong><img class="inline-logo" src="/assets/img/cmu.png" width="20" height="20" alt="">Carnegie Mellon University</strong>, advised by
@@ -31,123 +26,42 @@ layout: homepage
         <a href="https://research.miromind.ai/" target="_blank" rel="noopener noreferrer">MiroMind AI</a>, mentored by
         <a href="https://scholar.google.com/citations?user=iLOoUqIAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Dr. Yuntao Chen</a>.
       </p>
-      <div class="about-kicker mono reveal">Recent Updates</div>
+      <h3 class="about-kicker mono reveal">Recent Updates</h3>
       <ul class="updates reveal">
         <li><strong>Mind2Dialogue</strong> was accepted to the NeurIPS 2026 UserSim Workshop.</li>
         <li><strong>Harness Learning</strong> was accepted to the COLM 2026 LLA Workshop as a Spotlight Oral.</li>
       </ul>
-      <h2 id="research" class="about-kicker mono reveal">Interests</h2>
-      <p class="lede reveal">
-        I am interested in building <strong>reliable and scalable LLM agents</strong>.
-        I study how agents learn from interaction, use memory over long horizons, and adapt to different tasks and users.
-        My recent work focuses on harness adaptation, user simulation, and agent evaluation.
-      </p>
-
-      <figure class="loop-fig reveal" role="img"
-              aria-label="Diagram showing a human and the world connected through an LLM agent, with intent and assistance on one side and action and feedback on the other.">
-        <svg viewBox="0 0 860 320" xmlns="http://www.w3.org/2000/svg">
-          <!-- the quiet orbit holding the whole system -->
-          <path id="grand-orbit" class="orbit" fill="none" stroke="#c2cbc8" stroke-width="1.6" stroke-dasharray="0.1 7" stroke-linecap="round" d="M30,162 a390,122 0 1,0 780,0 a390,122 0 1,0 -780,0"/>
-          <g class="sat"><circle class="sat-ring" fill="none" stroke="#7e9aad" r="5.5"/><circle class="sat-core" fill="#7e9aad" r="2.2"/>
-            <animateMotion dur="36s" repeatCount="indefinite"><mpath href="#grand-orbit"/></animateMotion></g>
-          <path id="grand-orbit-b" fill="none" stroke="none" d="M810,162 a390,122 0 1,0 -780,0 a390,122 0 1,0 780,0"/>
-          <g class="sat"><circle class="sat-core" fill="#7e9aad" r="1.8"/>
-            <animateMotion dur="52s" repeatCount="indefinite"><mpath href="#grand-orbit-b"/></animateMotion></g>
-
-          <!-- field marks -->
-          <path class="plus" fill="none" stroke="#c2cbc8" d="M64,52 v10 M59,57 h10"/>
-          <path class="plus" fill="none" stroke="#c2cbc8" d="M812,70 v10 M807,75 h10"/>
-          <path class="plus" fill="none" stroke="#c2cbc8" d="M788,268 v10 M783,273 h10"/>
-          <path class="plus" fill="none" stroke="#c2cbc8" d="M96,250 v10 M91,255 h10"/>
-
-          <!-- flows -->
-          <path id="f-intent"   class="flow" d="M186,134 C246,92 308,92 358,124"/>
-          <path id="f-action"   class="flow" d="M490,124 C544,90 606,90 652,120"/>
-          <path id="f-feedback" class="flow" d="M652,200 C606,232 546,232 492,198"/>
-          <path id="f-assist"   class="flow" d="M356,198 C302,232 242,232 182,188"/>
-          <path class="arrow" d="M0,-4 L7,0 L0,4 z" transform="translate(358,124) rotate(34)"/>
-          <path class="arrow" d="M0,-4 L7,0 L0,4 z" transform="translate(652,120) rotate(33)"/>
-          <path class="arrow" d="M0,-4 L7,0 L0,4 z" transform="translate(492,198) rotate(212)"/>
-          <path class="arrow" d="M0,-4 L7,0 L0,4 z" transform="translate(182,188) rotate(212)"/>
-          <text x="272" y="86"  text-anchor="middle">intent</text>
-          <text x="572" y="84"  text-anchor="middle">action</text>
-          <text x="572" y="246" text-anchor="middle">feedback</text>
-          <text x="268" y="246" text-anchor="middle">assistance</text>
-
-          <!-- traveling signals -->
-          <circle class="dot" r="3"><animateMotion dur="3.4s" repeatCount="indefinite" begin="0s"><mpath href="#f-intent"/></animateMotion></circle>
-          <circle class="dot" r="3"><animateMotion dur="3.4s" repeatCount="indefinite" begin="0.8s"><mpath href="#f-action"/></animateMotion></circle>
-          <circle class="dot" r="3"><animateMotion dur="3.4s" repeatCount="indefinite" begin="1.6s"><mpath href="#f-feedback"/></animateMotion></circle>
-          <circle class="dot" r="3"><animateMotion dur="3.4s" repeatCount="indefinite" begin="2.4s"><mpath href="#f-assist"/></animateMotion></circle>
-
-          <!-- human -->
-          <circle class="node" cx="134" cy="160" r="46"/>
-          <circle class="glyph" cx="134" cy="148" r="9"/>
-          <path class="glyph" d="M116,184 c4,-15 32,-15 36,0"/>
-          <text class="t-name" x="134" y="232" text-anchor="middle">Human</text>
-          <text x="134" y="250" text-anchor="middle">intent, preference</text>
-
-          <!-- llm agent -->
-          <circle class="halo" cx="424" cy="160" r="66"/>
-          <circle class="node" cx="424" cy="160" r="56"/>
-          <path class="glyph agent-spark" stroke-width="2.4"
-                d="M424,136 v15 M424,169 v15 M400,160 h15 M433,160 h15 M407,143 l10.5,10.5 M430.5,166.5 l10.5,10.5 M441,143 l-10.5,10.5 M417.5,166.5 l-10.5,10.5"/>
-          <text class="t-name" x="424" y="242" text-anchor="middle">LLM Agent</text>
-          <text x="424" y="260" text-anchor="middle">reason, plan, act</text>
-
-          <!-- the world, wireframe -->
-          <g class="wglobe">
-            <circle class="wg-limb" fill="#f3f5f4" stroke="#8a9492" cx="716" cy="160" r="64"/>
-            <ellipse class="wg-line" fill="none" stroke="#dfe4e1" cx="716" cy="160" rx="14" ry="64"/>
-            <ellipse class="wg-line" fill="none" stroke="#dfe4e1" cx="716" cy="160" rx="36" ry="64"/>
-            <ellipse class="wg-line" fill="none" stroke="#dfe4e1" cx="716" cy="160" rx="54" ry="64"/>
-            <ellipse class="wg-line" fill="none" stroke="#dfe4e1" cx="716" cy="160" rx="64" ry="14"/>
-            <ellipse class="wg-line" fill="none" stroke="#dfe4e1" cx="716" cy="160" rx="64" ry="36"/>
-            <ellipse class="wg-line" fill="none" stroke="#dfe4e1" cx="716" cy="160" rx="64" ry="54"/>
-          </g>
-          <text class="t-name" x="716" y="252" text-anchor="middle">Environment</text>
-          <text x="716" y="270" text-anchor="middle">tools, tasks, world</text>
-        </svg>
-      </figure>
-
-      <div class="cards-3 reveal">
-        <div class="card">
-          <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-            <circle cx="20" cy="9" r="4.5"/>
-            <circle cx="9" cy="29" r="4.5"/>
-            <circle cx="31" cy="29" r="4.5"/>
-            <path d="M17.5 13l-6 11.5M22.5 13l6 11.5M13.5 29h13"/>
-          </svg>
-          <h3>Agent Learning</h3>
-          <p>Reinforcement learning for harness adaptation, tool use, and sustained interaction.</p>
-        </div>
-        <div class="card">
-          <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20 4l12 4.5v9c0 8-5 14.5-12 17.5C13 32 8 25.5 8 17.5v-9L20 4z"/>
-            <path d="M14.5 19.5l4 4 7-8"/>
-          </svg>
-          <h3>Human Aware Models</h3>
-          <p>User simulation and structured supervision for personalization and reasoning about user intent.</p>
-        </div>
-        <div class="card">
-          <svg class="icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M33 20a13 13 0 1 1-4-9.4"/>
-            <path d="M33 6v6h-6"/>
-            <circle cx="20" cy="20" r="3"/>
-          </svg>
-          <h3>Agent Evaluation</h3>
-          <p>Evaluating adaptation across tasks and the user information agents retain in memory.</p>
-        </div>
-      </div>
+      <h3 id="research" class="about-kicker mono reveal">Research Interests</h3>
+      <ul class="interests reveal">
+        <li>
+          <strong>Agent Learning.</strong>
+          Reinforcement learning for harness adaptation, tool use, and sustained interaction.
+          <span class="interest-work">Related work: <a href="https://arxiv.org/abs/2609.35738" target="_blank" rel="noopener">Harness Learning</a></span>
+        </li>
+        <li>
+          <strong>Human Aware Models.</strong>
+          User simulation and structured supervision for personalization and reasoning about user intent.
+          <span class="interest-work">Related work: <a href="https://arxiv.org/abs/2609.15972" target="_blank" rel="noopener">Mind2Dialogue</a></span>
+        </li>
+        <li>
+          <strong>Agent Evaluation.</strong>
+          Evaluating adaptation across tasks and the user information agents retain in memory.
+          <span class="interest-work">Related work: <a href="https://arxiv.org/abs/2612.09085" target="_blank" rel="noopener">LifeTrail</a>, <a href="https://arxiv.org/abs/2606.24595" target="_blank" rel="noopener">MemAudit</a></span>
+        </li>
+      </ul>
     </div>
   </div>
 </section>
+
+{% include publications.html %}
+
+{% include experience.html %}
 
 <section id="education" class="sec">
   <div class="sec-grid">
     <aside class="sec-aside">
       <div class="reveal">
-        <span class="sec-num mono">02</span>
+        <span class="sec-num mono">04</span>
         <h2 class="sec-label">Education</h2>
       </div>
     </aside>
@@ -175,10 +89,6 @@ layout: homepage
     </div>
   </div>
 </section>
-
-{% include experience.html %}
-
-{% include publications.html %}
 
 {% include blogs.html %}
 

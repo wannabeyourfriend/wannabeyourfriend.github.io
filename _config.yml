@@ -20,9 +20,8 @@ linkedin: https://www.linkedin.com/in/zixuan-wang-6b6b233b2
 # twitter: https://x.com/username
 # rednote: https://www.xiaohongshu.com/user/profile/
 
-# Images (e.g., your profile picture and your website's favicon)
+# Images (your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
-avatar: ./assets/img/avatar.png
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 

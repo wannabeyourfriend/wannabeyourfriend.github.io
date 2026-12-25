@@ -21,22 +21,20 @@ blogs:
     image: ./assets/img/blog-data-qa.png
     tags: ["Multi Hop QA", "Data Synthesis", "Deep Research"]
 
+  - title: "RC3: Rollout Chunking with Context Compression for Accelerating Long Horizon Reinforcement Learning"
+    date: "2/2026"
+    category: "Technical Blog"
+    link: "https://marble-hyssop-6ce.notion.site/RC3-Rollout-Chunking-with-Context-Compression-387d937be18d81bb84c9f71bffb75b65?pvs=73"
+    image: ./assets/img/rc3-rollout-chunking.webp
+    tags: ["Reinforcement Learning", "Context Compression"]
+    notes: Core Contributor
+
   - title: "Stabilizing Large Scale MoE Agentic Reinforcement Learning Training"
     date: "1/2026"
     category: "Technical Blog"
     link: "https://marble-hyssop-6ce.notion.site/Stabilizing-MoE-Agentic-RL-with-Router-Replay-389d937be18d80d3bedeee9ade77781c?pvs=73"
     image: ./assets/img/blog-moe.png
     tags: ["MoE", "Reinforcement Learning", "Agentic Training"]
-
-  
-
-  - title: "3D Visual Computing Course Notes"
-    date: "5/2025"
-    category: "Course Note"
-    summary: "Notes on 3D visual computing, including geometry processing, rendering, and 3D reconstruction techniques."
-    pdf: /assets/files/3d_visual_computing_course_notes.pdf
-    image: ./assets/img/blog-3d-visual-computing.png
-    tags: ["Computer Graphics", "3D Vision", "Course Notes"]
 
   - title: "Machine Learning Course Notes: Learning Theory"
     date: "1/2025"

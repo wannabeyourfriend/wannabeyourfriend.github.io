@@ -8,22 +8,9 @@
       </div>
     </aside>
     <div class="sec-body">
-      {% assign tech_blogs = site.data.blogs.blogs | where: "category", "Technical Blog" %}
-      {% assign course_notes = site.data.blogs.blogs | where: "category", "Course Note" %}
-
-      <div class="pub-group">
-        <p class="pub-kicker">Technical Blogs</p>
-        {% for blog in tech_blogs %}
-        {% include blog-row.html blog=blog %}
-        {% endfor %}
-      </div>
-
-      <div class="pub-group">
-        <p class="pub-kicker">Course Notes</p>
-        {% for blog in course_notes %}
-        {% include blog-row.html blog=blog %}
-        {% endfor %}
-      </div>
+      {% for blog in site.data.blogs.blogs %}
+      {% include blog-row.html blog=blog %}
+      {% endfor %}
     </div>
   </div>
 </section>

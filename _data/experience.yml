@@ -18,15 +18,6 @@ experience:
     tags: ["Agentic AI", "Large Language Models"]
     icon: "/assets/img/cmu.png"
 
-  - role: "Research Intern"
-    org: "MiroMind.ai"
-    org_link: "https://research.miromind.ai/"
-    type: "Internship"
-    period: "Jun 2025 to Nov 2025"
-    duration: "6 mos"
-    tags: ["Agentic AI", "Large Language Models"]
-    icon: "/assets/img/miromind.png"
-
   - role: "Research Assistant"
     org: "Halıcıoğlu Data Science Institute"
     org_sub: "UC San Diego (HDSI), MixLab, advised by Dr. Zhen Wang"
@@ -36,3 +27,12 @@ experience:
     duration: "6 mos"
     tags: ["Interactive AI", "Large Language Models"]
     icon: "/assets/img/ucsd.ico"
+
+  - role: "Research Intern"
+    org: "MiroMind.ai"
+    org_link: "https://research.miromind.ai/"
+    type: "Internship"
+    period: "Jun 2025 to Nov 2025"
+    duration: "6 mos"
+    tags: ["Agentic AI", "Large Language Models"]
+    icon: "/assets/img/miromind.png"

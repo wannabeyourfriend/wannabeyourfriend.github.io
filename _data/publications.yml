@@ -1,5 +1,6 @@
 publications:
   - title: "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long Horizon Real World Life Traces"
+    selected: true
     conference_short: Under Review
     conference: "CVPR 2027 (Under Review)"
     authors: "<strong>Zixuan Wang</strong>, Dayu Yue, Yilin Gui, Yufeng Zhou, Bocong Liu‡, Miao Liu†"
@@ -12,7 +13,8 @@ publications:
     notes: "†‡ Corresponding author"
 
   - title: "Harness Learning Enables Generalizable Test Time Adaptation"
-    conference_short: LLA Workshop
+    selected: true
+    conference_short: Spotlight Oral
     conference: "COLM 2026 LLA Workshop (Accepted, Spotlight Oral)"
     authors: "Alvin Zhang*, Xuecheng Liu*, <strong>Zixuan Wang*</strong>, Fahim Tajwar, Daman Arora, Ruslan Salakhutdinov, Daniel Khashabi, Yuda Song, Andrea Zanette"
     page: https://arxiv.org/abs/2609.35738
@@ -24,6 +26,7 @@ publications:
     notes: "* Equal contribution"
 
   - title: "Mind2Dialogue: Training Human Aware Language Models by Simulating User Mental States"
+    selected: true
     conference_short: UserSim Workshop
     conference: "NeurIPS 2026 UserSim Workshop (Accepted)"
     workshop_title: "Mind2Dialogue: Training Human Aware Language Models through Shared State User Simulation"
@@ -68,17 +71,10 @@ technical_reports:
     image: ./assets/img/mirothinker.png
     notes: Project Contributor
 
-selected_writing:
-  - title: "RC3: Rollout Chunking with Context Compression for Accelerating Long Horizon Reinforcement Learning"
-    conference_short: Selected Writing
-    conference: Technical Blog, February 2026
-    page: https://marble-hyssop-6ce.notion.site/RC3-Rollout-Chunking-with-Context-Compression-387d937be18d81bb84c9f71bffb75b65?pvs=73
-    page_label: Technical Blog
-    image: ./assets/img/rc3-rollout-chunking.webp
-    notes: Core Contributor
-
+# Only entries with "selected: true" are shown on the homepage.
 course_projects:
   - title: "An Optimization View of DP LLM Fine Tuning: When Does Bias Correction Help, and Can the Optimizer Be Improved?"
+    selected: true
     conference_short: Course
     conference: Optimization Course Project
     pdf: /assets/files/optimization-course-report.pdf
@@ -87,6 +83,7 @@ course_projects:
     notes: Independent
 
   - title: "Ego Embodied Reasoner: Egocentric Embodied Reasoning and Planning with MLLM via Reinforcement Learning"
+    selected: true
     conference_short: Course
     conference: Deep Reinforcement Learning Course Project, Instructed by Professor Huazhe Xu
     pdf: /assets/files/EgoReasoner.pdf
@@ -96,6 +93,7 @@ course_projects:
     notes: Project Leader
 
   - title: "EgoHOI: Prior Guided 3D Hand Object Interaction Reconstruction from Monocular Egocentric RGB Video"
+    selected: true
     conference_short: Course
     conference: Computer Vision Course Project
     pdf: /assets/files/EgoHOI.pdf

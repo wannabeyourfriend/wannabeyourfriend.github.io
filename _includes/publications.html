@@ -1,33 +1,28 @@
-<span id="publications" class="anchor-alias" aria-hidden="true"></span>
 <section id="research-projects" class="sec">
+  <span id="publications" class="anchor-alias" aria-hidden="true"></span>
   <div class="sec-grid">
     <aside class="sec-aside">
       <div class="reveal">
-        <span class="sec-num mono">04</span>
+        <span class="sec-num mono">02</span>
         <h2 class="sec-label">Publications<br>&amp; Manuscripts</h2>
-        <p class="sec-sub">Papers, technical reports, and selected writing.</p>
       </div>
     </aside>
     <div class="sec-body">
 
       <div class="pub-group">
-        <p class="pub-kicker">Papers &amp; Preprints</p>
+        <p class="pub-kicker">Selected</p>
         {% for link in site.data.publications.publications %}
-        {% include project-row.html link=link %}
+        {% if link.selected %}{% include project-row.html link=link %}{% endif %}
         {% endfor %}
       </div>
 
       <div class="pub-group">
-        <p class="pub-kicker">Technical Reports</p>
+        <p class="pub-kicker">Other Papers &amp; Reports</p>
+        {% for link in site.data.publications.publications %}
+        {% unless link.selected %}{% include compact-row.html link=link %}{% endunless %}
+        {% endfor %}
         {% for link in site.data.publications.technical_reports %}
-        {% include project-row.html link=link %}
-        {% endfor %}
-      </div>
-
-      <div class="pub-group">
-        <p class="pub-kicker">Selected Writing</p>
-        {% for link in site.data.publications.selected_writing %}
-        {% include project-row.html link=link %}
+        {% include compact-row.html link=link %}
         {% endfor %}
       </div>
 
