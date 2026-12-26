@@ -1,3 +1,4 @@
+# Entries with "selected: true" appear under Selected Writing, the rest under Blog.
 blogs:
   - title: "Context Management for Long Horizon Agents"
     date: "Oct 2026"
@@ -13,7 +14,6 @@ blogs:
     image: ./assets/img/blog-cot.png
     tags: ["Chain of Thought"]
 
-
   - title: "Multi Hop QA Synthesis for Large Scale Deep Research Agent"
     date: "Feb 2026"
     category: "Technical Blog"
@@ -22,12 +22,13 @@ blogs:
     tags: ["Multi Hop QA", "Data Synthesis", "Deep Research"]
 
   - title: "RC3: Rollout Chunking with Context Compression for Accelerating Long Horizon Reinforcement Learning"
+    selected: true
     date: "Feb 2026"
     category: "Technical Blog"
+    summary: "Splitting long agent rollouts into shorter chunks with compressed context makes rollout generation about two times faster."
     link: "https://marble-hyssop-6ce.notion.site/RC3-Rollout-Chunking-with-Context-Compression-387d937be18d81bb84c9f71bffb75b65?pvs=73"
     image: ./assets/img/rc3-rollout-chunking.webp
     tags: ["Reinforcement Learning", "Context Compression"]
-    notes: Core Contributor
 
   - title: "Stabilizing Large Scale MoE Agentic Reinforcement Learning Training"
     date: "Jan 2026"

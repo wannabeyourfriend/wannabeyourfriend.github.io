@@ -1,16 +1,18 @@
 <section id="research-projects" class="sec">
-  <h2 class="sec-title" id="publications">Publications &amp; Manuscripts</h2>
-  <p class="sec-note">* Equal contribution, † ‡ Corresponding author</p>
+  <h2 class="sec-title" id="publications">Selected Publications</h2>
+  <p class="sec-note">* Equal contribution, † Corresponding author</p>
 
   {% for link in site.data.publications.publications %}
   {% if link.selected %}{% include project-row.html link=link %}{% endif %}
   {% endfor %}
 
-  <h3 class="sub-title">Other Papers &amp; Reports</h3>
-  {% for link in site.data.publications.publications %}
-  {% unless link.selected %}{% include compact-row.html link=link %}{% endunless %}
-  {% endfor %}
-  {% for link in site.data.publications.technical_reports %}
-  {% include compact-row.html link=link %}
-  {% endfor %}
+  <details class="fold">
+    <summary><h3 class="sub-title">Other Manuscripts</h3></summary>
+    {% for link in site.data.publications.publications %}
+    {% unless link.selected %}{% include compact-row.html link=link %}{% endunless %}
+    {% endfor %}
+    {% for link in site.data.publications.technical_reports %}
+    {% include compact-row.html link=link %}
+    {% endfor %}
+  </details>
 </section>

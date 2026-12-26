@@ -2,58 +2,63 @@
 layout: homepage
 ---
 
-<section id="research" class="sec">
-  <h2 class="sec-title">Research Interests</h2>
-  <ul class="interests">
-    <li>
-      <strong>Agent Learning.</strong>
-      Reinforcement learning for harness adaptation, tool use, and sustained interaction.
-      <span class="interest-work">Related work: <a href="https://arxiv.org/abs/2609.35738" target="_blank" rel="noopener">Harness Learning</a></span>
-    </li>
-    <li>
-      <strong>Human Aware Models.</strong>
-      User simulation and structured supervision for personalization and reasoning about user intent.
-      <span class="interest-work">Related work: <a href="https://arxiv.org/abs/2609.15972" target="_blank" rel="noopener">Mind2Dialogue</a></span>
-    </li>
-    <li>
-      <strong>Agent Evaluation.</strong>
-      Evaluating adaptation across tasks and the user information agents retain in memory.
-      <span class="interest-work">Related work: <a href="https://arxiv.org/abs/2612.09085" target="_blank" rel="noopener">LifeTrail</a>, <a href="https://arxiv.org/abs/2606.24595" target="_blank" rel="noopener">MemAudit</a></span>
-    </li>
-  </ul>
-</section>
-
-<section id="news" class="sec">
-  <h2 class="sec-title">News</h2>
-  <ul class="dated">
-    {% for item in site.data.news.news %}
-    <li><span class="date">{{ item.date }}</span><span>{{ item.text }}</span></li>
-    {% endfor %}
-  </ul>
-</section>
-
-{% include publications.html %}
-
-{% include experience.html %}
-
 <section id="education" class="sec">
   <h2 class="sec-title">Education</h2>
   <div class="entry">
-    <div class="entry-head">
-      <h3 class="entry-title">B.S. in Mathematics and Physics</h3>
-      <span class="date">Sep 2023 to Jun 2027 (expected)</span>
-    </div>
+    <h3 class="entry-title">B.S. in Mathematics and Physics</h3>
     <div class="entry-org"><img class="logo" src="/assets/img/tsinghua.png" width="20" height="20" alt="">Tsinghua University</div>
-    <p class="entry-summary">Minor in Artificial Intelligence, GPA: 3.9/4.0</p>
+    <p class="entry-summary">GPA: 3.9/4.0</p>
   </div>
   <div class="entry">
-    <div class="entry-head">
-      <h3 class="entry-title">Visiting Student in Computer Science</h3>
-      <span class="date">Sep 2025 to Jan 2026</span>
-    </div>
+    <h3 class="entry-title">Visiting Student in Computer Science</h3>
     <div class="entry-org"><img class="logo" src="/assets/img/ucsd.ico" width="20" height="20" alt="">UC San Diego</div>
-    <p class="entry-summary">Marshall College, UCEAP, GPA: 3.9/4.0</p>
+    <p class="entry-summary">GPA: 3.9/4.0</p>
   </div>
 </section>
+
+<section id="research" class="sec">
+  <h2 class="sec-title">Research Interests</h2>
+  <p class="sec-intro">
+    My goal is to build <strong>reliable and scalable LLM agents</strong> that keep improving through interaction.
+    I am interested in four directions:
+  </p>
+  <ul class="interests">
+    <li>
+      <strong>Agentic Reinforcement Learning.</strong>
+      Developing algorithms that help agents learn efficiently from long interactions and adapt to new tasks at test time.
+      <ul class="works">
+        <li><a href="https://arxiv.org/abs/2609.35738" target="_blank" rel="noopener">Harness Learning Enables Generalizable Test Time Adaptation</a></li>
+        <li><a href="https://marble-hyssop-6ce.notion.site/RC3-Rollout-Chunking-with-Context-Compression-387d937be18d81bb84c9f71bffb75b65?pvs=73" target="_blank" rel="noopener">RC3: Rollout Chunking with Context Compression for Accelerating Long Horizon Reinforcement Learning</a></li>
+      </ul>
+    </li>
+    <li>
+      <strong>Agent Environment Scaling.</strong>
+      Synthesizing verifiable tasks and simulating realistic users to give agents rich experience to learn from at scale.
+      <ul class="works">
+        <li><a href="https://marble-hyssop-6ce.notion.site/Multi-hop-QA-Synthesis-for-Deep-Research-Agents-38ad937be18d80558889f9271a0cf6c0?pvs=73" target="_blank" rel="noopener">Multi Hop QA Synthesis for Large Scale Deep Research Agent</a></li>
+        <li><a href="https://arxiv.org/abs/2609.15972" target="_blank" rel="noopener">Mind2Dialogue: Training Human Aware Language Models by Simulating User Mental States</a></li>
+      </ul>
+    </li>
+    <li>
+      <strong>Agent Benchmarks.</strong>
+      Evaluating long term memory, personalization, and proactive assistance with real life records and controlled user simulation.
+      <ul class="works">
+        <li><a href="https://arxiv.org/abs/2612.09085" target="_blank" rel="noopener">LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long Horizon Real World Life Traces</a></li>
+        <li><a href="https://arxiv.org/abs/2606.24595" target="_blank" rel="noopener">MemAudit: Auditing Long Term Agent Memory via Hidden User State Recovery</a></li>
+      </ul>
+    </li>
+    <li>
+      <strong>AI for Science.</strong>
+      Exploring agents for scientific discovery, starting with a chemistry agent that derives reaction mechanisms one verified step at a time.
+      <ul class="works">
+        <li><a href="https://github.com/wannabeyourfriend/mechprover" target="_blank" rel="noopener">MechProver: Toward Automatic Total Synthesis in Organic Chemistry</a></li>
+      </ul>
+    </li>
+  </ul>
+</section>
+
+{% include experience.html %}
+
+{% include publications.html %}
 
 {% include blogs.html %}

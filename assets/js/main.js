@@ -1,12 +1,8 @@
-/* Footer year and the easter eggs: spark confetti, Claude mode, Konami warp, terminal. */
+/* Easter eggs: spark confetti, Claude mode, Konami warp, terminal. */
 (function () {
   'use strict';
 
   function $(s, p) { return (p || document).querySelector(s); }
-
-  /* ---------- footer year ---------- */
-  var yearEl = $('#year');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   /* ---------- toast ---------- */
   var toastEl = $('#toast');
@@ -102,11 +98,11 @@
   /* ---------- egg 4: the ` terminal ---------- */
   var term = null, termOut = null, termIn = null;
   var FILES = {
-    'about.txt': 'Zixuan (Alex) Wang, Mathematics and Physics undergraduate at Tsinghua, with a minor in AI.\nI study LLM agents, agentic reinforcement learning, and personalization.\nPreviously a research assistant at CMU, advised by Prof. Andrea Zanette.',
-    'research.txt': '1. Reliable and scalable LLM agents\n2. Learning from interaction and harness adaptation\n3. Memory, personalization, and agent evaluation',
+    'about.txt': 'Alex Zixuan Wang, Mathematics and Physics undergraduate at Tsinghua.\nInterested in agentic reinforcement learning, agent environment scaling, benchmarks, and AI for science.\nPreviously a research assistant at CMU, advised by Prof. Andrea Zanette.',
+    'research.txt': '1. Agentic reinforcement learning\n2. Agent environment scaling\n3. Agent benchmarks\n4. AI for science',
     'secrets.txt': 'nice try. the real secrets are the friends we made along the way ✳'
   };
-  var SECTIONS = ['about', 'research', 'news', 'research-projects', 'experience', 'education', 'blogs'];
+  var SECTIONS = ['about', 'education', 'research', 'experience', 'research-projects', 'writing', 'blogs'];
 
   function buildTerm() {
     term = document.createElement('div');
@@ -157,7 +153,7 @@
           '  <span class="accent">clear</span>, <span class="accent">exit</span>\n');
         break;
       case 'whoami':
-        print('Zixuan (Alex) Wang, undergraduate at Tsinghua University.\nInterested in building reliable and scalable LLM agents.\nsaxophone on weekends. 🎷\n');
+        print('Alex Zixuan Wang, undergraduate at Tsinghua University.\nInterested in building reliable and scalable LLM agents.\nsaxophone on weekends. 🎷\n');
         break;
       case 'ls':
         print('<span class="ok">' + Object.keys(FILES).join('  ') + '</span>\nsections/: ' + SECTIONS.join('  ') + '\n');

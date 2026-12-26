@@ -1,8 +1,21 @@
+<section id="writing" class="sec">
+  <h2 class="sec-title">Selected Writing</h2>
+  {% for blog in site.data.blogs.blogs %}
+  {% if blog.selected %}
+  <div class="entry">
+    <h3 class="entry-title"><a href="{{ blog.link }}" target="_blank" rel="noopener">{{ blog.title }}</a></h3>
+    <p class="entry-summary">{{ blog.summary }}</p>
+    <div class="entry-links"><a href="{{ blog.link }}" target="_blank" rel="noopener">Read article</a></div>
+  </div>
+  {% endif %}
+  {% endfor %}
+</section>
+
 <section id="blogs" class="sec">
-  <h2 class="sec-title">Blog</h2>
-  <ul class="dated">
+  <h2 class="sec-title">Blogs</h2>
+  <ul class="posts">
     {% for blog in site.data.blogs.blogs %}
-    {% include blog-row.html blog=blog %}
+    {% unless blog.selected %}{% include blog-row.html blog=blog %}{% endunless %}
     {% endfor %}
   </ul>
 </section>

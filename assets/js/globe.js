@@ -63,27 +63,16 @@
     return { x: v.x, y: v.y * ct - v.z * st, z: v.y * st + v.z * ct };
   }
 
-  function screen(p, scale) {
-    var k = R * (scale || 1);
-    return { x: CX + p.x * k, y: CY - p.y * k };
+  function screen(p) {
+    return { x: CX + p.x * R, y: CY - p.y * R };
   }
 
   function polyline(points) {
     var open = false;
     for (var i = 0; i < points.length; i++) {
       var p = points[i];
-      var vis = false;
-      if (p) {
-        if (p.z > 0.001) vis = true;
-        else if (p.scale > 1) {
-          // lifted off the surface: still visible past the limb until the
-          // earth's disk actually occludes it
-          var sx = p.x * p.scale, sy = p.y * p.scale;
-          vis = sx * sx + sy * sy > 1.0002;
-        }
-      }
-      if (vis) {
-        var s = screen(p, p.scale);
+      if (p && p.z > 0.001) {
+        var s = screen(p);
         if (!open) { ctx.moveTo(s.x, s.y); open = true; }
         else ctx.lineTo(s.x, s.y);
       } else {
@@ -250,7 +239,7 @@
     ctx.globalAlpha = 1;
   }
 
-  /* ----- places I've been, and the flights between them ----- */
+  /* ----- places I've been ----- */
   var CITIES = {
     beijing:     { lat: 39.90,  lon: 116.41, label: 'beijing' },
     changsha:    { lat: 28.23,  lon: 112.97, label: 'changsha' },
@@ -262,53 +251,12 @@
     salvador:    { lat: -12.97, lon: -38.50, label: 'salvador' },
     sydney:      { lat: -33.87, lon: 151.21, label: 'sydney' }
   };
-  var ROUTES = [
-    ['beijing', 'changsha'],
-    ['beijing', 'singapore'],
-    ['beijing', 'addis'],      // ethiopian airlines, the long way to brazil
-    ['addis', 'saopaulo'],
-    ['saopaulo', 'salvador'],
-    ['beijing', 'losangeles'], // the exchange semester
-    ['losangeles', 'sandiego'],
-    ['beijing', 'sydney']
-  ];
 
-  function slerp(a, b, f) {
-    var dot = a.x * b.x + a.y * b.y + a.z * b.z;
-    dot = Math.max(-1, Math.min(1, dot));
-    var om = Math.acos(dot);
-    if (om < 1e-6) return a;
-    var sa = Math.sin((1 - f) * om) / Math.sin(om);
-    var sb = Math.sin(f * om) / Math.sin(om);
-    return { x: a.x * sa + b.x * sb, y: a.y * sa + b.y * sb, z: a.z * sa + b.z * sb };
-  }
-
-  function drawRoutes() {
-    var i, k, key;
-    // arcs, gently lifted off the surface like real flight paths
-    ctx.strokeStyle = colors.arc;
-    ctx.lineWidth = 1;
-    for (i = 0; i < ROUTES.length; i++) {
-      var a = vec(CITIES[ROUTES[i][0]].lat, CITIES[ROUTES[i][0]].lon);
-      var b = vec(CITIES[ROUTES[i][1]].lat, CITIES[ROUTES[i][1]].lon);
-      var pts = [];
-      for (k = 0; k <= 36; k++) {
-        var f = k / 36;
-        var p = view(slerp(a, b, f));
-        p.scale = 1 + 0.07 * Math.sin(Math.PI * f); // cruise altitude
-        pts.push(p);
-      }
-      ctx.beginPath();
-      polyline(pts);
-      ctx.globalAlpha = 0.8;
-      ctx.stroke();
-      ctx.globalAlpha = 1;
-    }
-
-    // city pins + labels on the front hemisphere
+  // city pins + labels on the front hemisphere
+  function drawCities() {
     ctx.font = '9px "Schibsted Grotesk", sans-serif';
     ctx.textAlign = 'left';
-    for (key in CITIES) {
+    for (var key in CITIES) {
       var c = CITIES[key];
       var pv = view(vec(c.lat, c.lon));
       if (pv.z <= 0.02) continue;
@@ -617,7 +565,7 @@
     drawLand();
     drawDayNight();
     drawRipples(dt);
-    drawRoutes();
+    drawCities();
     drawSatellites();
     drawMoonLayer();
 

@@ -3,35 +3,33 @@ publications:
     selected: true
     conference_short: Preprint
     conference: "Preprint, 2026"
-    authors: "<strong>Zixuan Wang</strong>, Dayu Yue, Yilin Gui, Yufeng Zhou, Bocong Liu‡, Miao Liu†"
+    authors: "<strong>Zixuan Wang</strong>, Dayu Yue, Yilin Gui, Yufeng Zhou, Bocong Liu, Miao Liu†"
     page: https://arxiv.org/abs/2612.09085
     pdf: https://arxiv.org/pdf/2612.09085
     project: https://wangzixuan-looki.github.io/lifetrail.github.io/
     summary: "Over 1,300 user reviewed questions on months of real world multimodal life records test personalization, memory, proactive assistance, and grounding."
     image: ./assets/img/lifetrail.png
     diagram: true
-    notes: "†‡ Corresponding author"
 
   - title: "Harness Learning Enables Generalizable Test Time Adaptation"
     selected: true
     accepted: true
     conference_short: ICLR 2027
     conference: "ICLR 2027 (Accepted)"
-    authors: "Alvin Zhang*, Xuecheng Liu*, <strong>Zixuan Wang*</strong>, Fahim Tajwar, Daman Arora, Ruslan Salakhutdinov, Daniel Khashabi, Yuda Song, Andrea Zanette"
+    authors: "Alvin Zhang*, Xuecheng Liu*, <strong>Zixuan Wang*</strong>, Fahim Tajwar, Daman Arora, Ruslan Salakhutdinov, Daniel Khashabi, Yuda Song†, Andrea Zanette†"
     page: https://arxiv.org/abs/2609.35738
     pdf: https://arxiv.org/pdf/2609.35738
     project: https://alvinzh04.github.io/Harness-Learning-Website/
     summary: "Training a proposer to adapt a solver's executable harness from execution feedback, with transfer to unseen tasks."
     image: ./assets/img/harness-learning.png
     diagram: true
-    notes: "* Equal contribution"
 
   - title: "Mind2Dialogue: Training Human Aware Language Models by Simulating User Mental States"
     selected: true
     accepted: true
     conference_short: ICLR 2027
     conference: "ICLR 2027 (Accepted)"
-    authors: "<strong>Zixuan Wang*</strong>, Yufan Zhou*, Jinzhou Tang*, Xinle Yu, Chengjun Wu, Lyumanshan Ye, Zhaoxiang Feng, Letian Peng, Adyasha Patra, Fan Bai, Enze Ma, Zhengding Hu, Jianyang Gu, Zhao Wang, Yufei Ding, Jingbo Shang, Tianmin Shu, Zhiting Hu, Zhen Wang"
+    authors: "<strong>Zixuan Wang*</strong>, Yufan Zhou*, Jinzhou Tang*, Xinle Yu, Chengjun Wu, Lyumanshan Ye, Zhaoxiang Feng, Letian Peng, Adyasha Patra, Fan Bai, Enze Ma, Zhengding Hu, Jianyang Gu, Zhao Wang, Yufei Ding, Jingbo Shang, Tianmin Shu, Zhiting Hu, Zhen Wang†"
     page: https://arxiv.org/abs/2609.15972
     pdf: https://arxiv.org/pdf/2609.15972
     project: https://wannabeyourfriend.github.io/mind2dialogue/
@@ -40,7 +38,6 @@ publications:
     summary: "User simulation with shared state provides privileged supervision for personalization and theory of mind reasoning."
     image: ./assets/img/mind2dialogue.png
     diagram: true
-    notes: (*Equal Contribution)
 
   - title: "Drift Calibration in Geometric Eye Tracking Systems"
     conference_short: Preprint
@@ -64,7 +61,7 @@ publications:
 
 technical_reports:
   - title: "MiroThinker: Pushing the Performance Boundaries of Open Source Research Agents via Model, Context, and Interactive Scaling"
-    conference_short: Technical Report
+    conference_short: Preprint
     conference: Preprint, arXiv:2511.11793
     page: https://arxiv.org/abs/2511.11793
     code: https://github.com/MiroMindAI/MiroThinker

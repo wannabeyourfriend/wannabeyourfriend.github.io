@@ -106,7 +106,7 @@ img { display: block; max-width: 100%; }
 .page {
   max-width: 896px;
   margin: 0 auto;
-  padding: 72px 28px 0;
+  padding: 72px 28px 88px;
 }
 
 /* ---------- Name ---------- */
@@ -126,14 +126,26 @@ img { display: block; max-width: 100%; }
   line-height: 1.14;
   user-select: none;
 }
+.name-zh {
+  display: inline-block;
+  font-family: 'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', SimSun, serif;
+  font-size: 0.92em;
+  white-space: nowrap;
+}
 
 /* ---------- Bio ---------- */
 .bio {
   display: grid;
   grid-template-columns: 264px minmax(0, 1fr);
   gap: 60px;
-  align-items: start;
+  align-items: center;
   margin-top: 44px;
+}
+.bio-title {
+  margin: 0 0 14px;
+  font-size: 1.16rem;
+  font-weight: 600;
+  line-height: 1.4;
 }
 .bio-text p + p { margin-top: 16px; }
 
@@ -153,14 +165,14 @@ img { display: block; max-width: 100%; }
 
 .links {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  gap: 6px 18px;
-  max-width: 240px;
-  margin: 0 auto;
+  gap: 9px;
   font-family: var(--sans);
-  font-size: 0.9rem;
+  font-size: 0.95rem;
+  color: var(--gray);
 }
+.links a { color: var(--ink); text-decoration-color: transparent; }
+.links a:hover { text-decoration-color: currentColor; }
 
 /* ---------- Sections ---------- */
 .sec {
@@ -176,11 +188,36 @@ img { display: block; max-width: 100%; }
   line-height: 1.3;
 }
 .sub-title {
-  margin: 34px 0 0;
+  margin: 0;
   font-size: 1.3rem;
   font-weight: 400;
   line-height: 1.4;
 }
+.fold {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.fold summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  list-style: none;
+  cursor: pointer;
+}
+.fold summary::-webkit-details-marker { display: none; }
+.fold summary::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border: solid var(--gray);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(-45deg);
+  transition: transform 0.2s ease;
+}
+.fold[open] summary::before { transform: rotate(45deg); }
+.fold summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
 .sec-note {
   margin: -8px 0 20px;
   font-size: 0.9rem;
@@ -209,20 +246,33 @@ img { display: block; max-width: 100%; }
 .badge-accepted { background: var(--accent-bg); color: var(--accent); font-weight: 600; }
 
 /* ---------- Research interests ---------- */
+.sec-intro { margin-bottom: 14px; }
 .interests { padding-left: 20px; }
-.interests li + li { margin-top: 12px; }
-.interest-work { display: block; font-size: 0.95rem; color: var(--gray); }
-
-/* ---------- Dated lists: news and blog ---------- */
-.dated { padding: 0; list-style: none; }
-.dated li {
-  display: grid;
-  grid-template-columns: 88px minmax(0, 1fr);
-  gap: 20px;
-  align-items: baseline;
+.interests > li + li { margin-top: 20px; }
+.works {
+  margin-top: 6px;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--gray);
 }
-.dated li + li { margin-top: 12px; }
-.dated .badge { margin-left: 4px; }
+.works li + li { margin-top: 5px; }
+
+/* ---------- Blog ---------- */
+.posts { padding: 0; list-style: none; }
+.posts li {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 24px;
+  align-items: baseline;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.posts li:first-child { padding-top: 6px; }
+.posts li:last-child { border-bottom: 0; }
+.post-title { justify-self: start; text-decoration-color: transparent; }
+.post-title:hover { text-decoration-color: currentColor; }
 
 /* ---------- Entries: papers, positions, degrees ---------- */
 .entry + .entry {
@@ -282,26 +332,6 @@ html.claude .logo { background: #fff; border-radius: 3px; }
   color: var(--gray);
 }
 .entry-links a { color: var(--accent); font-weight: 500; }
-
-/* ---------- Footer ---------- */
-.footer {
-  display: flex;
-  justify-content: space-between;
-  gap: 24px;
-  max-width: 840px;
-  margin: 72px auto 0;
-  padding: 20px 0 36px;
-  border-top: 1px solid var(--line);
-  font-family: var(--sans);
-  font-size: 0.8rem;
-  color: var(--gray);
-}
-.hint kbd {
-  font-family: var(--mono);
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  padding: 1px 5px;
-}
 
 /* ---------- Toast ---------- */
 .toast {
@@ -395,24 +425,15 @@ html.claude .logo { background: #fff; border-radius: 3px; }
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 900px) {
-  .footer { margin-left: 28px; margin-right: 28px; }
-}
-
 @media (max-width: 760px) {
-  .page { padding: 48px 22px 0; }
+  .page { padding: 48px 22px 56px; }
   .name { font-size: 2.2rem; }
   .bio { grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 32px; }
   .bio-globe { width: 176px; margin: 44px auto 52px; }
   .sec { margin-top: 48px; }
   .entry-head { flex-direction: column; }
   .entry-sub { display: block; margin-left: 0; }
-  .dated li { grid-template-columns: 74px minmax(0, 1fr); gap: 14px; }
-  .footer { margin-left: 22px; margin-right: 22px; }
-}
-
-@media (hover: none) {
-  .hint { display: none; }
+  .posts li { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 20px 0; }
 }
 
 /* ---------- Reduced motion ---------- */

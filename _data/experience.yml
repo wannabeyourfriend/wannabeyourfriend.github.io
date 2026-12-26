@@ -2,31 +2,27 @@ experience:
   - role: "Research Intern"
     org: "Looki"
     org_link:
-    org_sub: "Model Team"
-    period: "Apr 2026 to Present"
-    summary: 'Leading <a href="https://arxiv.org/abs/2612.09085" target="_blank" rel="noopener">LifeTrail</a>, a benchmark of 1,327 questions built from over 180,000 multimodal life records of more than 150 users.'
+    org_sub: 'Model Team, mentored by <a href="https://www.linkedin.com/in/bocong-liu-b5167719/" target="_blank" rel="noopener">Bocong Liu</a>, advised by <a href="https://aptx4869lm.github.io/" target="_blank" rel="noopener">Prof. Miao Liu</a>'
+    summary: 'Led <a href="https://arxiv.org/abs/2612.09085" target="_blank" rel="noopener">LifeTrail</a>, a benchmark of 1,327 questions built from over 180,000 multimodal life records of more than 150 users.'
     icon: "/assets/img/looki.svg"
 
   - role: "Research Assistant"
     org: "CMU Zanette's Lab"
     org_link: "https://azanette.com/"
-    org_sub: "Advised by Prof. Andrea Zanette"
-    period: "Apr 2026 to Sep 2026"
+    org_sub: 'Advised by <a href="https://azanette.com/" target="_blank" rel="noopener">Prof. Andrea Zanette</a>'
     summary: 'Core contributor to <a href="https://arxiv.org/abs/2609.35738" target="_blank" rel="noopener">Harness Learning</a>, which trains a proposer model to revise agent harnesses from observed rollouts.'
     icon: "/assets/img/cmu.png"
 
   - role: "Research Assistant"
     org: "Halıcıoğlu Data Science Institute"
-    org_sub: "UC San Diego, MixLab, advised by Dr. Zhen Wang"
-    org_link: "https://mixlab.ucsd.edu/"
-    period: "Nov 2025 to Apr 2026"
+    org_sub: 'UC San Diego, advised by <a href="https://zhenwang9102.github.io/" target="_blank" rel="noopener">Prof. Zhen Wang</a>'
+    org_link: "https://datascience.ucsd.edu/"
     summary: 'Led <a href="https://arxiv.org/abs/2609.15972" target="_blank" rel="noopener">Mind2Dialogue</a>, a data synthesis framework with privileged distillation for personalization and theory of mind reasoning.'
     icon: "/assets/img/ucsd.ico"
 
   - role: "Research Intern"
     org: "MiroMind AI"
     org_link: "https://research.miromind.ai/"
-    org_sub: "Agentic RL Team, mentored by Dr. Yuntao Chen"
-    period: "Jun 2025 to Nov 2025"
+    org_sub: 'Agentic RL Team, mentored by <a href="https://scholar.google.com/citations?user=iLOoUqIAAAAJ&hl=en" target="_blank" rel="noopener">Dr. Yuntao Chen</a>, advised by <a href="https://jifengdai.org/" target="_blank" rel="noopener">Prof. Jifeng Dai</a>'
     summary: 'Contributed to <a href="https://arxiv.org/abs/2511.11793" target="_blank" rel="noopener">MiroThinker</a> and was a core contributor to <a href="https://marble-hyssop-6ce.notion.site/RC3-Rollout-Chunking-with-Context-Compression-387d937be18d81bb84c9f71bffb75b65?pvs=73" target="_blank" rel="noopener">RC3</a>, a rollout chunking method for agentic reinforcement learning.'
     icon: "/assets/img/miromind.png"

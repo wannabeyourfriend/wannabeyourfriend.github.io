@@ -1,11 +1,8 @@
 <section id="experience" class="sec">
-  <h2 class="sec-title">Experience</h2>
+  <h2 class="sec-title">Research Experience</h2>
   {% for item in site.data.experience.experience %}
   <div class="entry">
-    <div class="entry-head">
-      <h3 class="entry-title">{{ item.role }}</h3>
-      <span class="date">{{ item.period }}</span>
-    </div>
+    <h3 class="entry-title">{{ item.role }}</h3>
     <div class="entry-org">
       <img class="logo" src="{{ item.icon }}" width="20" height="20" alt="">{% if item.org_link %}<a href="{{ item.org_link }}" target="_blank" rel="noopener">{{ item.org }}</a>{% else %}{{ item.org }}{% endif %}
       {% if item.org_sub %}<span class="entry-sub">{{ item.org_sub }}</span>{% endif %}
