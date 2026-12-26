@@ -13,6 +13,7 @@
   --line:      #e4e4e2;
   --underline: rgba(103, 103, 103, 0.38);
 
+  --link:          #1a5fb4;
   --accent:        #46616f;  /* dusty slate blue */
   --accent-bg:     #e7eef2;
   --neutral-bg:    #f1f1ef;
@@ -42,6 +43,7 @@ html.claude {
   --line:      #394247;
   --underline: rgba(167, 177, 175, 0.45);
 
+  --link:       #8ab8f0;
   --accent:     #9db8c9;
   --accent-bg:  #34434b;
   --neutral-bg: #333c41;
@@ -148,12 +150,10 @@ img { display: block; max-width: 100%; }
 .links {
   display: flex;
   gap: 9px;
-  margin-top: 20px;
-  font-family: var(--sans);
-  font-size: 0.95rem;
+  margin-top: 16px;
   color: var(--gray);
 }
-.links a { color: var(--ink); text-decoration-color: transparent; }
+.links a { color: var(--link); text-decoration-color: transparent; }
 .links a:hover { text-decoration-color: currentColor; }
 
 /* ---------- Sections ---------- */
