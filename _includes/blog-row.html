@@ -1,10 +1,10 @@
 {% assign blog = include.blog %}
 {% assign blog_href = blog.pdf | default: blog.link %}
-<div class="note-row reveal">
-  <div class="note-date">{{ blog.date }}</div>
-  <h3 class="note-title">
+<li>
+  <span class="date">{{ blog.date }}</span>
+  <span>
     <a href="{{ blog_href }}" target="_blank" rel="noopener">{{ blog.title }}</a>
-    {% if blog.category == "Course Note" %}<span class="tag">Course Note</span>{% endif %}
-    {% if blog.notes %}<span class="tag">{{ blog.notes }}</span>{% endif %}
-  </h3>
-</div>
+    {% if blog.category == "Course Note" %}<span class="badge">Course Note</span>{% endif %}
+    {% if blog.notes %}<span class="badge">{{ blog.notes }}</span>{% endif %}
+  </span>
+</li>

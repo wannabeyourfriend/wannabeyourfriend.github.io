@@ -1,13 +1,15 @@
 {% assign item = include.link %}
 {% assign item_href = item.page | default: item.pdf | default: item.code %}
-<div class="compact reveal">
-  <h3 class="compact-title"><a href="{{ item_href }}" target="_blank" rel="noopener">{{ item.title }}</a></h3>
-  {% if item.authors %}<div class="pub-authors">{{ item.authors }}</div>{% endif %}
-  <div class="compact-meta">
-    <span class="compact-venue">{{ item.conference }}</span>
+<div class="entry entry-compact">
+  <div class="entry-head">
+    <h4 class="entry-title"><a href="{{ item_href }}" target="_blank" rel="noopener">{{ item.title }}</a></h4>
+    <span class="badge">{{ item.conference_short }}</span>
+  </div>
+  {% if item.authors %}<div class="entry-authors">{{ item.authors }}</div>{% endif %}
+  <div class="entry-links">
     {% if item.notes %}<span>{{ item.notes }}</span>{% endif %}
+    {% if item.page %}<a href="{{ item.page }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
     {% if item.pdf %}<a href="{{ item.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}
     {% if item.code %}<a href="{{ item.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
-    {% if item.video %}<a href="{{ item.video }}" target="_blank" rel="noopener">Video</a>{% endif %}
   </div>
 </div>

@@ -306,7 +306,7 @@
     }
 
     // city pins + labels on the front hemisphere
-    ctx.font = '8.5px "JetBrains Mono", monospace';
+    ctx.font = '9px "Schibsted Grotesk", sans-serif';
     ctx.textAlign = 'left';
     for (key in CITIES) {
       var c = CITIES[key];
@@ -321,7 +321,8 @@
       if (pv.z > 0.3) {
         ctx.fillStyle = colors.label;
         ctx.globalAlpha = Math.min(1, (pv.z - 0.3) * 2.2);
-        ctx.fillText(c.label, sp.x + 5, sp.y + 3);
+        // skip labels that the canvas edge would cut off
+        if (sp.x + 5 + ctx.measureText(c.label).width <= W) ctx.fillText(c.label, sp.x + 5, sp.y + 3);
       }
       ctx.globalAlpha = 1;
     }

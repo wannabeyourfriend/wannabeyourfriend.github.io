@@ -1,31 +1,16 @@
 <section id="research-projects" class="sec">
-  <span id="publications" class="anchor-alias" aria-hidden="true"></span>
-  <div class="sec-grid">
-    <aside class="sec-aside">
-      <div class="reveal">
-        <span class="sec-num mono">02</span>
-        <h2 class="sec-label">Publications<br>&amp; Manuscripts</h2>
-      </div>
-    </aside>
-    <div class="sec-body">
+  <h2 class="sec-title" id="publications">Publications &amp; Manuscripts</h2>
+  <p class="sec-note">* Equal contribution, † ‡ Corresponding author</p>
 
-      <div class="pub-group">
-        <p class="pub-kicker">Selected</p>
-        {% for link in site.data.publications.publications %}
-        {% if link.selected %}{% include project-row.html link=link %}{% endif %}
-        {% endfor %}
-      </div>
+  {% for link in site.data.publications.publications %}
+  {% if link.selected %}{% include project-row.html link=link %}{% endif %}
+  {% endfor %}
 
-      <div class="pub-group">
-        <p class="pub-kicker">Other Papers &amp; Reports</p>
-        {% for link in site.data.publications.publications %}
-        {% unless link.selected %}{% include compact-row.html link=link %}{% endunless %}
-        {% endfor %}
-        {% for link in site.data.publications.technical_reports %}
-        {% include compact-row.html link=link %}
-        {% endfor %}
-      </div>
-
-    </div>
-  </div>
+  <h3 class="sub-title">Other Papers &amp; Reports</h3>
+  {% for link in site.data.publications.publications %}
+  {% unless link.selected %}{% include compact-row.html link=link %}{% endunless %}
+  {% endfor %}
+  {% for link in site.data.publications.technical_reports %}
+  {% include compact-row.html link=link %}
+  {% endfor %}
 </section>

@@ -1,43 +1,12 @@
-/* Interactions: scroll reveals, nav state, contribution wave, city chips,
-   and the easter eggs — spark confetti, Claude mode, Konami warp, terminal. */
+/* Footer year and the easter eggs: spark confetti, Claude mode, Konami warp, terminal. */
 (function () {
   'use strict';
 
   function $(s, p) { return (p || document).querySelector(s); }
-  function $$(s, p) { return Array.prototype.slice.call((p || document).querySelectorAll(s)); }
 
   /* ---------- footer year ---------- */
   var yearEl = $('#year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-  /* ---------- live durations for "Present" roles ---------- */
-  $$('.xp-dur[data-start]').forEach(function (el) {
-    var p = el.dataset.start.split('-');
-    var now = new Date();
-    var months = (now.getFullYear() - +p[0]) * 12 + (now.getMonth() + 1 - +p[1]) + 1;
-    if (months < 1) months = 1;
-    var y = Math.floor(months / 12), m = months % 12;
-    el.textContent = y
-      ? y + ' yr' + (y > 1 ? 's' : '') + (m ? ' ' + m + ' mo' + (m > 1 ? 's' : '') : '')
-      : m + ' mo' + (m > 1 ? 's' : '');
-  });
-
-  /* ---------- nav scrolled state ---------- */
-  var nav = $('#nav');
-  function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 8); }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-
-  /* ---------- scroll reveals ---------- */
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) {
-        en.target.classList.add('in');
-        io.unobserve(en.target);
-      }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  $$('.reveal').forEach(function (el) { io.observe(el); });
 
   /* ---------- toast ---------- */
   var toastEl = $('#toast');
@@ -137,7 +106,7 @@
     'research.txt': '1. Reliable and scalable LLM agents\n2. Learning from interaction and harness adaptation\n3. Memory, personalization, and agent evaluation',
     'secrets.txt': 'nice try. the real secrets are the friends we made along the way ✳'
   };
-  var SECTIONS = ['about', 'research', 'research-projects', 'experience', 'education', 'blogs', 'course-projects', 'tokens'];
+  var SECTIONS = ['about', 'research', 'news', 'research-projects', 'experience', 'education', 'blogs'];
 
   function buildTerm() {
     term = document.createElement('div');
@@ -184,7 +153,6 @@
           '  <span class="accent">go</span> &lt;section&gt;    scroll to a section\n' +
           '  <span class="accent">open</span> github|cv|linkedin|mail\n' +
           '  <span class="accent">globe</span> warp      give the planet a push\n' +
-          '  <span class="accent">tokens</span>          how much have the agents read\n' +
           '  <span class="accent">claude</span>          toggle night mode\n' +
           '  <span class="accent">clear</span>, <span class="accent">exit</span>\n');
         break;
@@ -206,7 +174,7 @@
       case 'open':
         var urls = {
           github: 'https://github.com/wannabeyourfriend',
-          cv: $('.nav-cta a') ? $('.nav-cta a').href : '#',
+          cv: $('#cv-link').href,
           linkedin: 'https://www.linkedin.com/in/zixuan-wang-6b6b233b2',
           mail: 'mailto:alex.zixuan.wang@outlook.com'
         };
@@ -220,13 +188,6 @@
       case 'claude':
         setClaude(!document.documentElement.classList.contains('claude'), true);
         print('<span class="ok">theme toggled ✳</span>\n');
-        break;
-      case 'tokens':
-        if (window.__tokens) {
-          print('<span class="ok">' + window.__tokens.stats() + '</span>');
-          print('<span class="accent">token 即生产力</span>: tokens are productivity ✳\n');
-          window.__tokens.rain();
-        } else print('telemetry is locked or still loading\n');
         break;
       case 'sudo':
         print('<span class="accent">permission denied:</span> this incident will be reported to absolutely no one.\n');
@@ -265,7 +226,7 @@
   if (window.console && console.log) {
     console.log(
       '%c✳%c hello, curious one.\n' +
-      'eggs: click my name ×5, type "claude", konami code, press `, §07 hides a rain\n' +
+      'eggs: click my name ×5, type "claude", konami code, press `\n' +
       'source: https://github.com/wannabeyourfriend/wannabeyourfriend.github.io',
       'color:#8aa6b5;font-size:28px;', 'color:inherit;font-size:12px;'
     );

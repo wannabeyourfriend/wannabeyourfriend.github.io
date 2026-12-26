@@ -1,16 +1,8 @@
 <section id="blogs" class="sec">
-  <div class="sec-grid">
-    <aside class="sec-aside">
-      <div class="reveal">
-        <span class="sec-num mono">05</span>
-        <h2 class="sec-label">Blogs</h2>
-        <p class="sec-sub">Technical blogs and course notes.</p>
-      </div>
-    </aside>
-    <div class="sec-body">
-      {% for blog in site.data.blogs.blogs %}
-      {% include blog-row.html blog=blog %}
-      {% endfor %}
-    </div>
-  </div>
+  <h2 class="sec-title">Blog</h2>
+  <ul class="dated">
+    {% for blog in site.data.blogs.blogs %}
+    {% include blog-row.html blog=blog %}
+    {% endfor %}
+  </ul>
 </section>

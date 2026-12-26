@@ -25,91 +25,59 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&family=Schibsted+Grotesk:wght@400..600&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="/assets/css/site.css?v=12">
+    <link rel="stylesheet" href="/assets/css/site.css?v=14">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
-    <header class="nav" id="nav">
-      <div class="nav-inner">
-        <a class="brand" href="#top" id="brand" title="✳">
-          <span>{{ site.title }}</span>
-        </a>
-        <nav class="nav-links" aria-label="Sections">
-          <a href="#about">About</a>
-          <a href="#research-projects">Publications</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#blogs">Blogs</a>
-          <a href="#course-projects">Course Projects</a>
-        </nav>
-        <div class="nav-cta">
-          <a class="btn btn-ghost btn-sm" href="{{ site.cv_link }}" target="_blank" rel="noopener">CV <span class="arr">↗</span></a>
-        </div>
-      </div>
-    </header>
+    <main id="main" class="page">
+      <header class="masthead">
+        <h1 class="name" id="brand" title="✳">Zixuan (Alex) Wang</h1>
+      </header>
 
-    <main id="main">
-      <section class="hero" id="top">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="overline">{{ site.position }} at {{ site.affiliation }}</p>
-            <h1 class="hero-h">Zixuan (Alex) Wang</h1>
-            <p class="hero-sub">
-              I'm a Mathematics and Physics undergraduate at
-              <span class="institution"><img class="inline-logo" src="/assets/img/tsinghua.png" width="20" height="20" alt="">Tsinghua University</span>,
-              with a minor in Artificial Intelligence.
-              I work on agentic reinforcement learning, agent evaluation, and LLM personalization.
-            </p>
-            <p class="hero-availability">I am applying to graduate programs in the U.S. for Fall 2027.</p>
-            <div class="hero-actions">
-              <a class="btn" href="{{ site.cv_link }}" target="_blank" rel="noopener">Download CV <span class="arr">↗</span></a>
-              <a class="btn btn-ghost" href="mailto:{{ site.email }}">Email</a>
-            </div>
-            <div class="social-links" aria-label="Research profiles">
-              {% include social-links.html %}
-            </div>
-          </div>
-          <div class="hero-globe">
+      <section id="about" class="bio">
+        <div class="bio-side">
+          <div class="bio-globe">
             <canvas id="globe" aria-label="A slowly rotating wireframe globe with two small satellites"></canvas>
           </div>
+          <nav class="links" aria-label="Profiles and contact">
+            {% include social-links.html %}
+          </nav>
+        </div>
+        <div class="bio-text">
+          <p>
+            I am an undergraduate in Mathematics and Physics at <strong>Tsinghua University</strong>, with a minor in Artificial Intelligence.
+            I am interested in building <strong>reliable and scalable LLM agents</strong>.
+            I study how agents learn from interaction, use memory over long horizons, and adapt to different tasks and users.
+          </p>
+          <p>
+            I am currently a research intern at <strong>Looki</strong>.
+            I have worked as a research assistant at <strong>Carnegie Mellon University</strong>, advised by
+            <a href="https://azanette.com/" target="_blank" rel="noopener noreferrer">Prof. Andrea Zanette</a>.
+            During my Fall 2025 exchange at <strong>UC San Diego</strong>, I was an undergraduate researcher at the
+            <a href="https://mixlab.ucsd.edu" target="_blank" rel="noopener noreferrer">UCSD MixLab</a> (HDSI) with
+            <a href="https://zhenwang9102.github.io" target="_blank" rel="noopener noreferrer">Dr. Zhen Wang</a>.
+            Earlier, I was a research intern at
+            <a href="https://research.miromind.ai/" target="_blank" rel="noopener noreferrer">MiroMind AI</a>, mentored by
+            <a href="https://scholar.google.com/citations?user=iLOoUqIAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Dr. Yuntao Chen</a>.
+          </p>
+          <p><strong>I am applying to graduate programs in the U.S. for Fall 2027.</strong></p>
         </div>
       </section>
 
-      <div class="container">
-        {{ content }}
-      </div>
+      {{ content }}
     </main>
 
     <footer class="footer">
-      <div class="footer-inner">
-        <p class="footer-big reveal">Get in touch</p>
-        <div class="footer-actions reveal">
-          <a class="btn" href="mailto:{{ site.email }}">Say hello <span class="arr">→</span></a>
-          <div class="social-links" aria-label="Research profiles">
-            {% include social-links.html %}
-          </div>
-        </div>
-        <div class="footer-base">
-          <span>
-            <svg class="spark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-              <path d="M16 3v8.5M16 20.5V29M3 16h8.5M20.5 16H29M6.8 6.8l6 6M19.2 19.2l6 6M25.2 6.8l-6 6M12.8 19.2l-6 6"
-                    stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
-            </svg>
-            © <span id="year">2026</span> {{ site.title }}
-          </span>
-          <span>Powered by <a href="https://jekyllrb.com" target="_blank" rel="noopener">Jekyll</a></span>
-          <span class="hint">psst, press <kbd>`</kbd></span>
-        </div>
-      </div>
+      <span>© <span id="year">2026</span> {{ site.title }}</span>
+      <span class="hint">psst, press <kbd>`</kbd></span>
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="/assets/js/globe.js?v=10" defer></script>
-    <script src="/assets/js/main.js?v=7" defer></script>
-    <script src="/assets/js/tokens.js?v=6" defer></script>
+    <script src="/assets/js/globe.js?v=11" defer></script>
+    <script src="/assets/js/main.js?v=9" defer></script>
   </body>
 </html>

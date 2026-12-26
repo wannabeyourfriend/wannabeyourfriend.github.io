@@ -1,38 +1,32 @@
 experience:
-  - role: "Intern"
+  - role: "Research Intern"
     org: "Looki"
     org_link:
-    type: "Internship"
+    org_sub: "Model Team"
     period: "Apr 2026 to Present"
-    start: "2026-04"
-    duration: "1 mo"
-    tags: ["Agentic AI", "Human Centered AI", "Large Language Models"]
+    summary: 'Leading <a href="https://arxiv.org/abs/2612.09085" target="_blank" rel="noopener">LifeTrail</a>, a benchmark of 1,327 questions built from over 180,000 multimodal life records of more than 150 users.'
     icon: "/assets/img/looki.svg"
 
   - role: "Research Assistant"
     org: "CMU Zanette's Lab"
     org_link: "https://azanette.com/"
-    type:
+    org_sub: "Advised by Prof. Andrea Zanette"
     period: "Apr 2026 to Sep 2026"
-    duration: "6 mos"
-    tags: ["Agentic AI", "Large Language Models"]
+    summary: 'Core contributor to <a href="https://arxiv.org/abs/2609.35738" target="_blank" rel="noopener">Harness Learning</a>, which trains a proposer model to revise agent harnesses from observed rollouts.'
     icon: "/assets/img/cmu.png"
 
   - role: "Research Assistant"
     org: "Halıcıoğlu Data Science Institute"
-    org_sub: "UC San Diego (HDSI), MixLab, advised by Dr. Zhen Wang"
+    org_sub: "UC San Diego, MixLab, advised by Dr. Zhen Wang"
     org_link: "https://mixlab.ucsd.edu/"
-    type:
     period: "Nov 2025 to Apr 2026"
-    duration: "6 mos"
-    tags: ["Interactive AI", "Large Language Models"]
+    summary: 'Led <a href="https://arxiv.org/abs/2609.15972" target="_blank" rel="noopener">Mind2Dialogue</a>, a data synthesis framework with privileged distillation for personalization and theory of mind reasoning.'
     icon: "/assets/img/ucsd.ico"
 
   - role: "Research Intern"
-    org: "MiroMind.ai"
+    org: "MiroMind AI"
     org_link: "https://research.miromind.ai/"
-    type: "Internship"
+    org_sub: "Agentic RL Team, mentored by Dr. Yuntao Chen"
     period: "Jun 2025 to Nov 2025"
-    duration: "6 mos"
-    tags: ["Agentic AI", "Large Language Models"]
+    summary: 'Contributed to <a href="https://arxiv.org/abs/2511.11793" target="_blank" rel="noopener">MiroThinker</a> and was a core contributor to <a href="https://marble-hyssop-6ce.notion.site/RC3-Rollout-Chunking-with-Context-Compression-387d937be18d81bb84c9f71bffb75b65?pvs=73" target="_blank" rel="noopener">RC3</a>, a rollout chunking method for agentic reinforcement learning.'
     icon: "/assets/img/miromind.png"
