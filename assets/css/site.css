@@ -106,22 +106,34 @@ img { display: block; max-width: 100%; }
 .page {
   max-width: 896px;
   margin: 0 auto;
-  padding: 72px 28px 88px;
+  padding: 48px 28px 88px;
 }
 
-/* ---------- Name ---------- */
-.masthead { text-align: center; }
-.masthead::after {
-  content: '';
-  display: block;
-  width: 140px;
-  margin: 26px auto 0;
-  border-top: 1px solid var(--line);
+/* ---------- Masthead: globe on the left, name on the right ---------- */
+.masthead {
+  display: grid;
+  grid-template-columns: 264px minmax(0, 1fr);
+  gap: 48px;
+  align-items: center;
 }
+
+/* The moon orbits 0.75 globe widths from the centre, outside this box. */
+.masthead-globe {
+  width: 208px;
+  aspect-ratio: 1;
+  margin: 40px auto;
+}
+.masthead-globe canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+.masthead-globe canvas:active { cursor: grabbing; }
+
 .name {
-  display: inline-block;
   margin: 0;
-  font-size: 2.75rem;
+  font-size: 2.5rem;
   font-weight: 400;
   line-height: 1.14;
   user-select: none;
@@ -133,40 +145,10 @@ img { display: block; max-width: 100%; }
   white-space: nowrap;
 }
 
-/* ---------- Bio ---------- */
-.bio {
-  display: grid;
-  grid-template-columns: 264px minmax(0, 1fr);
-  gap: 60px;
-  align-items: center;
-  margin-top: 44px;
-}
-.bio-title {
-  margin: 0 0 14px;
-  font-size: 1.16rem;
-  font-weight: 600;
-  line-height: 1.4;
-}
-.bio-text p + p { margin-top: 16px; }
-
-/* The moon orbits 0.75 globe widths from the centre, outside this box. */
-.bio-globe {
-  width: 208px;
-  aspect-ratio: 1;
-  margin: 46px auto 60px;
-}
-.bio-globe canvas {
-  display: block;
-  width: 100%;
-  height: 100%;
-  cursor: grab;
-}
-.bio-globe canvas:active { cursor: grabbing; }
-
 .links {
   display: flex;
-  justify-content: center;
   gap: 9px;
+  margin-top: 20px;
   font-family: var(--sans);
   font-size: 0.95rem;
   color: var(--gray);
@@ -179,6 +161,17 @@ img { display: block; max-width: 100%; }
   margin-top: 60px;
   scroll-margin-top: 28px;
 }
+
+/* Personal Profile and Education share a row */
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 52px;
+  margin-top: 36px;
+}
+.pair .sec { margin-top: 0; }
+.pair .entry + .entry { margin-top: 18px; padding-top: 18px; }
+#about p + p { margin-top: 16px; }
 .sec-title {
   margin: 0 0 20px;
   padding-bottom: 10px;
@@ -427,9 +420,11 @@ html.claude .logo { background: #fff; border-radius: 3px; }
 /* ---------- Responsive ---------- */
 @media (max-width: 760px) {
   .page { padding: 48px 22px 56px; }
+  .masthead { grid-template-columns: minmax(0, 1fr); gap: 20px; text-align: center; }
+  .masthead-globe { width: 176px; margin: 32px auto 44px; }
   .name { font-size: 2.2rem; }
-  .bio { grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 32px; }
-  .bio-globe { width: 176px; margin: 44px auto 52px; }
+  .links { justify-content: center; }
+  .pair { grid-template-columns: minmax(0, 1fr); gap: 48px; margin-top: 44px; }
   .sec { margin-top: 48px; }
   .entry-head { flex-direction: column; }
   .entry-sub { display: block; margin-left: 0; }

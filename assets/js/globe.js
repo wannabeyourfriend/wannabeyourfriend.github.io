@@ -256,6 +256,7 @@
   function drawCities() {
     ctx.font = '9px "Schibsted Grotesk", sans-serif';
     ctx.textAlign = 'left';
+    var drawn = [];
     for (var key in CITIES) {
       var c = CITIES[key];
       var pv = view(vec(c.lat, c.lon));
@@ -269,8 +270,15 @@
       if (pv.z > 0.3) {
         ctx.fillStyle = colors.label;
         ctx.globalAlpha = Math.min(1, (pv.z - 0.3) * 2.2);
-        // skip labels that the canvas edge would cut off
-        if (sp.x + 5 + ctx.measureText(c.label).width <= W) ctx.fillText(c.label, sp.x + 5, sp.y + 3);
+        // skip labels that the canvas edge would cut off or that would overlap another
+        var x = sp.x + 5, y = sp.y + 3, right = x + ctx.measureText(c.label).width;
+        var clash = drawn.some(function (d) {
+          return x < d.right && right > d.x && Math.abs(y - d.y) < 9;
+        });
+        if (right <= W && !clash) {
+          ctx.fillText(c.label, x, y);
+          drawn.push({ x: x, right: right, y: y });
+        }
       }
       ctx.globalAlpha = 1;
     }

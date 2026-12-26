@@ -27,41 +27,30 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&family=Schibsted+Grotesk:wght@400..600&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="/assets/css/site.css?v=15">
+    <link rel="stylesheet" href="/assets/css/site.css?v=16">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
     <main id="main" class="page">
       <header class="masthead">
-        <h1 class="name" id="brand" title="✳">Alex Zixuan Wang <span class="name-zh" lang="zh-Hans">「王子轩」</span></h1>
-      </header>
-
-      <section id="about" class="bio">
-        <div class="bio-side">
-          <div class="bio-globe">
-            <canvas id="globe" aria-label="A slowly rotating wireframe globe with two small satellites"></canvas>
-          </div>
+        <div class="masthead-globe">
+          <canvas id="globe" aria-label="A slowly rotating wireframe globe with two small satellites"></canvas>
+        </div>
+        <div class="masthead-text">
+          <h1 class="name" id="brand" title="✳">Alex Zixuan Wang <span class="name-zh" lang="zh-Hans">「王子轩」</span></h1>
           <nav class="links" aria-label="Profiles and contact">
             {% include social-links.html %}
           </nav>
         </div>
-        <div class="bio-text">
-          <h2 class="bio-title">Personal Profile</h2>
-          <p>
-            I am a senior undergraduate in Mathematics and Physics at <strong>Tsinghua University</strong>.
-            I work on <strong>agentic reinforcement learning</strong>, with broad interests in <strong>agent environment scaling</strong>, <strong>benchmarks</strong>, and <strong>AI for science</strong>.
-          </p>
-          <p><strong>I am applying to graduate programs in the U.S. for Fall 2027.</strong></p>
-        </div>
-      </section>
+      </header>
 
       {{ content }}
     </main>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="/assets/js/globe.js?v=12" defer></script>
+    <script src="/assets/js/globe.js?v=13" defer></script>
     <script src="/assets/js/main.js?v=10" defer></script>
   </body>
 </html>
