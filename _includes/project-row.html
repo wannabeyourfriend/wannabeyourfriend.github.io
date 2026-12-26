@@ -6,7 +6,6 @@
     <span class="badge{% if item.accepted %} badge-accepted{% endif %}">{{ item.conference_short }}</span>
   </div>
   {% if item.authors %}<div class="entry-authors">{{ item.authors }}</div>{% endif %}
-  {% if item.summary %}<p class="entry-summary">{{ item.summary }}</p>{% endif %}
   <div class="entry-links">
     {% if item.page %}<a href="{{ item.page }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
     {% if item.pdf %}<a href="{{ item.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}
